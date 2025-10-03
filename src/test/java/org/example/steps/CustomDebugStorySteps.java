@@ -4,9 +4,7 @@ import io.cucumber.java.ru.Когда;
 import org.springframework.beans.factory.annotation.Autowired;
 import ru.ibsqa.chameleon.steps.AbstractSteps;
 
-/**
- * Пример реализации кастомных шагов уровня BDD.
- */
+
 public class CustomDebugStorySteps extends AbstractSteps {
 
     @Autowired
@@ -15,7 +13,6 @@ public class CustomDebugStorySteps extends AbstractSteps {
     @Когда("^debug \"([^\"]*)\"")
     public void stepDebug(String param) {
         flow(() ->
-                // Здесь происходит вызов кастомного тестового шага, в котором и реализуется основная логика
                 customDebugSteps.stepDebug(param)
         );
     }
